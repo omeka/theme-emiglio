@@ -668,8 +668,8 @@ a.button:hover {
     height: auto;
     width: auto;
     padding: 0.5em;
-    border: 1px blue dashed;
     color: #807500;
+    background-color: #fff;
   }
 
   /* @end */
